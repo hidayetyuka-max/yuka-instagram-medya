@@ -1,0 +1,531 @@
+{
+ "hesap": "17841401579534928",
+ "not": "Kullanıcı onayı: Windsor ile paylaş. Her kayıt bir kez paylaşılır.",
+ "paylasimlar": [
+  {
+   "tarih": "2026-12-31",
+   "saat": "10:30",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H1-1-fotokitap-1.jpg"
+  },
+  {
+   "tarih": "2026-12-31",
+   "saat": "12:30",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G1-1-anatolia-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G1-1-anatolia-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G1-1-anatolia-3.jpg"
+   ],
+   "caption": "Yeni yıl, yeni albüm.\nNew year, new album.\n\nYUKA Anatolia\n\n#deriAlbüm #leatheralbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2026-12-31",
+   "saat": "14:00",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R1-1-fotokitap.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R1-1-fotokitap-kapak.jpg",
+   "caption": "Yılın son sayfası.\nThe last page of the year.\n\nYUKA Fotokitap\n\n#fotokitap #photobook #anılar #memories #fotoğrafkitabı #yukaalbum"
+  },
+  {
+   "tarih": "2026-12-31",
+   "saat": "16:00",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H1-2-black-art-1.jpg"
+  },
+  {
+   "tarih": "2026-12-31",
+   "saat": "18:30",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G1-2-fotokitap-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G1-2-fotokitap-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G1-2-fotokitap-3.jpg"
+   ],
+   "caption": "Last pages of the year.\nYılın son sayfaları.\n\nYUKA Fotokitap\n\n#fotokitap #photobook #anılar #memories #fotoğrafkitabı #yukaalbum"
+  },
+  {
+   "tarih": "2026-12-31",
+   "saat": "20:15",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R1-2-hera.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R1-2-hera-kapak.jpg",
+   "caption": "Here's to new memories.\nYeni anılara.\n\nYUKA Hera\n\n#deriAlbüm #leatheralbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2026-12-31",
+   "saat": "21:00",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H1-3-helen-4.jpg"
+  },
+  {
+   "tarih": "2026-12-31",
+   "saat": "21:45",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G1-3-mg-love-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G1-3-mg-love-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G1-3-mg-love-3.jpg"
+   ],
+   "caption": "Yeni yıla aşkla.\nInto the new year with love.\n\nYUKA Magazine · Love\n\n#magazineAlbüm #dergiAlbüm #magazinealbum #düğünalbümü #weddingalbum #yukaalbum"
+  },
+  {
+   "tarih": "2026-12-31",
+   "saat": "22:45",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R1-3-mg-noir.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R1-3-mg-noir-kapak.jpg",
+   "caption": "Gece yarısı siyahı.\nNoir · dergi kapak.\n\nYUKA Magazine · Noir\n\n#magazineAlbüm #dergiAlbüm #magazinealbum #düğünalbümü #weddingalbum #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-01",
+   "saat": "10:30",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H2-1-hera-0.jpg"
+  },
+  {
+   "tarih": "2027-01-01",
+   "saat": "12:30",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G2-1-italian-white-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G2-1-italian-white-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G2-1-italian-white-3.jpg"
+   ],
+   "caption": "Welcome, new year.\nYeni yıla hoş geldin.\n\nYUKA Italian White\n\n#ketenAlbüm #linenalbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-01",
+   "saat": "14:00",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R2-1-helen.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R2-1-helen-kapak.jpg",
+   "caption": "Happy new year.\nMutlu yıllar.\n\nYUKA Helen\n\n#paketAlbüm #düğünalbümü #weddingalbum #ailealbümü #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-01",
+   "saat": "16:00",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H2-2-paris-2.jpg"
+  },
+  {
+   "tarih": "2027-01-01",
+   "saat": "18:30",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G2-2-roma-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G2-2-roma-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G2-2-roma-3.jpg"
+   ],
+   "caption": "Bir yıl, bir albüm.\nOne year, one album.\n\nYUKA Roma\n\n#ketenAlbüm #linenalbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-01",
+   "saat": "20:15",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R2-2-fotokitap.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R2-2-fotokitap-kapak.jpg",
+   "caption": "Yeni yıl, boş sayfalar.\nNew year, blank pages.\n\nYUKA Fotokitap\n\n#fotokitap #photobook #anılar #memories #fotoğrafkitabı #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-01",
+   "saat": "21:00",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H2-3-mg-forever-4.jpg"
+  },
+  {
+   "tarih": "2027-01-01",
+   "saat": "21:45",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G2-3-olivia-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G2-3-olivia-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G2-3-olivia-3.jpg"
+   ],
+   "caption": "Tiny hands, new year.\nMinik eller, yeni yıl.\n\nYUKA Olivia\n\n#bebekAlbümü #babyalbum #ilkYıl #newborn #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-01",
+   "saat": "22:45",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R2-3-mg-forever.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R2-3-mg-forever-kapak.jpg",
+   "caption": "Forever starts now.\nForever · dergi kapak.\n\nYUKA Magazine · Forever\n\n#magazineAlbüm #dergiAlbüm #magazinealbum #düğünalbümü #weddingalbum #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-02",
+   "saat": "10:30",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H3-1-milano-2.jpg"
+  },
+  {
+   "tarih": "2027-01-02",
+   "saat": "12:30",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G3-1-saphire-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G3-1-saphire-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G3-1-saphire-3.jpg"
+   ],
+   "caption": "Sakin renkler, yeni sayfa.\nCalm colours, new page.\n\nYUKA Saphire\n\n#ketenAlbüm #linenalbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-02",
+   "saat": "14:00",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R3-1-milano.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R3-1-milano-kapak.jpg",
+   "caption": "Keten, sakin bir başlangıç.\nLinen, a calm start.\n\nYUKA Milano\n\n#ketenAlbüm #linenalbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-02",
+   "saat": "16:00",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H3-2-olivia-4.jpg"
+  },
+  {
+   "tarih": "2027-01-02",
+   "saat": "18:30",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G3-2-mg-wedding-day-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G3-2-mg-wedding-day-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G3-2-mg-wedding-day-3.jpg"
+   ],
+   "caption": "Wedding Day, on the cover.\nWedding Day · dergi kapak.\n\nYUKA Magazine · Wedding Day\n\n#magazineAlbüm #dergiAlbüm #magazinealbum #düğünalbümü #weddingalbum #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-02",
+   "saat": "20:15",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R3-2-smart.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R3-2-smart-kapak.jpg",
+   "caption": "Colour your new year.\nYeni yılı renklendirin.\n\nYUKA Smart\n\n#dergiAlbüm #magazinealbum #düğünalbümü #weddingalbum #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-02",
+   "saat": "21:00",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H3-3-roma-2.jpg"
+  },
+  {
+   "tarih": "2027-01-02",
+   "saat": "21:45",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G3-3-magazine-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G3-3-magazine-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G3-3-magazine-3.jpg"
+   ],
+   "caption": "Dergi gibi, sizin hikayeniz.\nLike a magazine.\n\nYUKA Magazine\n\n#dergiAlbüm #magazinealbum #düğünalbümü #weddingalbum #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-02",
+   "saat": "22:45",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R3-3-kampanyali.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R3-3-kampanyali-kapak.jpg",
+   "caption": "Güneş sarısı bir albüm.\nA sunshine yellow album.\n\nYUKA Kampanyalı Albüm\n\n#kampanyalıAlbüm #paketAlbüm #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-03",
+   "saat": "10:30",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H4-1-istanbul-3.jpg"
+  },
+  {
+   "tarih": "2027-01-03",
+   "saat": "12:30",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G4-1-troya-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G4-1-troya-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G4-1-troya-3.jpg"
+   ],
+   "caption": "Stacked with love.\nSevgiyle üst üste.\n\nYUKA Troya\n\n#ketenAlbüm #linenalbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-03",
+   "saat": "14:00",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R4-1-istanbul.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R4-1-istanbul-kapak.jpg",
+   "caption": "Made in Istanbul.\nİstanbul atölyemizde.\n\nYUKA İstanbul\n\n#ketenAlbüm #linenalbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-03",
+   "saat": "16:00",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H4-2-brown-2.jpg"
+  },
+  {
+   "tarih": "2027-01-03",
+   "saat": "18:30",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G4-2-paris-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G4-2-paris-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G4-2-paris-3.jpg"
+   ],
+   "caption": "Paris, zarif ve sade.\nElegant and simple.\n\nYUKA Paris\n\n#ketenAlbüm #linenalbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-03",
+   "saat": "20:15",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R4-2-anatolia.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R4-2-anatolia-kapak.jpg",
+   "caption": "Deri, yıllarca sizinle.\nLeather that stays.\n\nYUKA Anatolia\n\n#deriAlbüm #leatheralbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-03",
+   "saat": "21:00",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H4-3-mg-panorama-4.jpg"
+  },
+  {
+   "tarih": "2027-01-03",
+   "saat": "21:45",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G4-3-hitit-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G4-3-hitit-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G4-3-hitit-3.jpg"
+   ],
+   "caption": "Script names on leather.\nDeride isimleriniz.\n\nYUKA Hitit\n\n#deriAlbüm #leatheralbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-03",
+   "saat": "22:45",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R4-3-mg-wedding-day.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R4-3-mg-wedding-day-kapak.jpg",
+   "caption": "Your wedding, on the cover.\nKapakta düğününüz.\n\nYUKA Magazine · Wedding Day\n\n#magazineAlbüm #dergiAlbüm #magazinealbum #düğünalbümü #weddingalbum #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-04",
+   "saat": "10:30",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H5-1-atlas-4.jpg"
+  },
+  {
+   "tarih": "2027-01-04",
+   "saat": "12:30",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G5-1-mg-classic-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G5-1-mg-classic-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G5-1-mg-classic-3.jpg"
+   ],
+   "caption": "Klasik, sade, zamansız.\nClassic · magazine cover.\n\nYUKA Magazine · Classic\n\n#magazineAlbüm #dergiAlbüm #magazinealbum #düğünalbümü #weddingalbum #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-04",
+   "saat": "14:00",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R5-1-roma.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R5-1-roma-kapak.jpg",
+   "caption": "Gri keten, altın isimler.\nGrey linen, gold names.\n\nYUKA Roma\n\n#ketenAlbüm #linenalbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-04",
+   "saat": "16:00",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H5-2-smart-5.jpg"
+  },
+  {
+   "tarih": "2027-01-04",
+   "saat": "18:30",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G5-2-helen-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G5-2-helen-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G5-2-helen-3.jpg"
+   ],
+   "caption": "Three albums, one story.\nÜç albüm, tek hikaye.\n\nYUKA Helen\n\n#paketAlbüm #düğünalbümü #weddingalbum #ailealbümü #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-04",
+   "saat": "20:15",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R5-2-atlas.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R5-2-atlas-kapak.jpg",
+   "caption": "Hold your story.\nHikayeniz elinizde.\n\nYUKA Atlas\n\n#deriAlbüm #leatheralbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-04",
+   "saat": "21:00",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H5-3-kampanyali-3.jpg"
+  },
+  {
+   "tarih": "2027-01-04",
+   "saat": "21:45",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G5-3-maya-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G5-3-maya-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G5-3-maya-3.jpg"
+   ],
+   "caption": "İlk yılın albümü.\nThe first year's album.\n\nYUKA Maya\n\n#bebekAlbümü #babyalbum #ilkYıl #newborn #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-04",
+   "saat": "22:45",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R5-3-mg-trio.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R5-3-mg-trio-kapak.jpg",
+   "caption": "Üç fotoğraf, tek kapak.\nTrio · magazine cover.\n\nYUKA Magazine · Trio\n\n#magazineAlbüm #dergiAlbüm #magazinealbum #düğünalbümü #weddingalbum #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-05",
+   "saat": "10:30",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H6-1-magazine-2.jpg"
+  },
+  {
+   "tarih": "2027-01-05",
+   "saat": "12:30",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G6-1-brown-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G6-1-brown-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G6-1-brown-3.jpg"
+   ],
+   "caption": "Warm brown, warm hearts.\nSıcak kahve deri.\n\nYUKA Brown\n\n#deriAlbüm #leatheralbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-05",
+   "saat": "14:00",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R6-1-magazine.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R6-1-magazine-kapak.jpg",
+   "caption": "Your year in a magazine.\nYılınız bir dergide.\n\nYUKA Magazine\n\n#dergiAlbüm #magazinealbum #düğünalbümü #weddingalbum #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-05",
+   "saat": "16:00",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H6-2-heraklia-0.jpg"
+  },
+  {
+   "tarih": "2027-01-05",
+   "saat": "18:30",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G6-2-istanbul-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G6-2-istanbul-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G6-2-istanbul-3.jpg"
+   ],
+   "caption": "İstanbul koleksiyonu.\nThe Istanbul collection.\n\nYUKA İstanbul\n\n#ketenAlbüm #linenalbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-05",
+   "saat": "20:15",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R6-2-heraklia.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R6-2-heraklia-kapak.jpg",
+   "caption": "Aile için üç albüm.\nThree albums for family.\n\nYUKA Heraklia\n\n#paketAlbüm #düğünalbümü #weddingalbum #ailealbümü #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-05",
+   "saat": "21:00",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H6-3-mg-horizon-4.jpg"
+  },
+  {
+   "tarih": "2027-01-05",
+   "saat": "21:45",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G6-3-kampanyali-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G6-3-kampanyali-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G6-3-kampanyali-3.jpg"
+   ],
+   "caption": "One album, bright colours.\nKampanyalı albüm.\n\nYUKA Kampanyalı Albüm\n\n#kampanyalıAlbüm #paketAlbüm #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-05",
+   "saat": "22:45",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R6-3-italian-white.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R6-3-italian-white-kapak.jpg",
+   "caption": "Start the year in white.\nYıla beyazla başlayın.\n\nYUKA Italian White\n\n#ketenAlbüm #linenalbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-06",
+   "saat": "10:30",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H7-1-anatolia-2.jpg"
+  },
+  {
+   "tarih": "2027-01-06",
+   "saat": "12:30",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G7-1-mg-noir-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G7-1-mg-noir-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G7-1-mg-noir-3.jpg"
+   ],
+   "caption": "Siyah beyaz bir kapak.\nNoir · magazine cover.\n\nYUKA Magazine · Noir\n\n#magazineAlbüm #dergiAlbüm #magazinealbum #düğünalbümü #weddingalbum #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-06",
+   "saat": "14:00",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R7-1-troya.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R7-1-troya-kapak.jpg",
+   "caption": "Katman katman anılar.\nLayers of memories.\n\nYUKA Troya\n\n#ketenAlbüm #linenalbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-06",
+   "saat": "16:00",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H7-2-italian-white-4.jpg"
+  },
+  {
+   "tarih": "2027-01-06",
+   "saat": "18:30",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G7-2-natura-art-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G7-2-natura-art-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G7-2-natura-art-3.jpg"
+   ],
+   "caption": "Earthy tones, true moments.\nDoğal tonlar.\n\nYUKA Natura Art\n\n#ketenAlbüm #linenalbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-06",
+   "saat": "20:15",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R7-2-mg-editorial.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R7-2-mg-editorial-kapak.jpg",
+   "caption": "Editorial, like a real magazine.\nEditorial · dergi kapak.\n\nYUKA Magazine · Editorial\n\n#magazineAlbüm #dergiAlbüm #magazinealbum #düğünalbümü #weddingalbum #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-06",
+   "saat": "21:00",
+   "tur": "hikaye",
+   "image_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/hikayeler/H7-3-natura-art-3.jpg"
+  },
+  {
+   "tarih": "2027-01-06",
+   "saat": "21:45",
+   "tur": "gonderi",
+   "image_urls": [
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G7-3-frigya-1.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G7-3-frigya-2.jpg",
+    "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/gonderiler/G7-3-frigya-3.jpg"
+   ],
+   "caption": "Gri, sakin bir yıl.\nGrey, a calm year.\n\nYUKA Frigya\n\n#deriAlbüm #leatheralbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  },
+  {
+   "tarih": "2027-01-06",
+   "saat": "22:45",
+   "tur": "reels",
+   "video_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R7-3-natura-art.mp4",
+   "cover_url": "https://yuka-dosya.yukaalbum.workers.dev/medya/h1231/reels/R7-3-natura-art-kapak.jpg",
+   "caption": "Doğal dokular, yeni yıl.\nNatural textures.\n\nYUKA Natura Art\n\n#ketenAlbüm #linenalbum #düğünalbümü #weddingalbum #fotoğrafalbümü #yukaalbum"
+  }
+ ]
+}
